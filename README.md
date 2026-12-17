@@ -1,7 +1,7 @@
 # Billing
 
 <!-- crenspire:header -->
-[![Go Reference](https://pkg.go.dev/badge/github.com/crenspire/laravel-go-billing.svg)](https://pkg.go.dev/github.com/crenspire/laravel-go-billing) ![Laravel Go 0.3](https://img.shields.io/badge/Laravel%20Go-0.3-ff2d20) ![Go 1.27+](https://img.shields.io/badge/go-1.27%2B-00add8) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Go Reference](https://pkg.go.dev/badge/github.com/crenspire/laravel-go-billing.svg)](https://pkg.go.dev/github.com/crenspire/laravel-go-billing) ![Laravel Go 0.4](https://img.shields.io/badge/Laravel%20Go-0.4-ff2d20) ![Go 1.27+](https://img.shields.io/badge/go-1.27%2B-00add8) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Also available for Laravel Rust: [crenspire/laravel-rust-billing](https://github.com/crenspire/laravel-rust-billing).
 
@@ -11,7 +11,7 @@ Also available for Laravel Rust: [crenspire/laravel-rust-billing](https://github
 Subscriptions and one-off payments for [Laravel Go](https://laravel.com/go), in the spirit of Laravel Cashier, with **Stripe** and **Razorpay** behind one provider-neutral API.
 
 > [!NOTE]
-> Laravel Go is in beta (0.x). This package targets `go.laravel.com` v0.3 and may need changes when the framework releases breaking changes.
+> Laravel Go is in beta (0.x). This package targets `go.laravel.com` v0.4 and may need changes when the framework releases breaking changes.
 
 > [!WARNING]
 > The package calls Stripe's and Razorpay's REST APIs directly, without their SDKs, and several request and response fields were written from memory. **Check every field marked in [Provider fields to verify](#provider-fields-to-verify) against the providers' API references, in test mode, before you take real payments.**
